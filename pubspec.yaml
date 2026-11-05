@@ -1,0 +1,22 @@
+﻿name: postly_monorepo
+publish_to: none
+
+environment:
+  sdk: ^3.7.0
+
+scripts:
+  watch_app_server: cd app_server && dart run bin/main.dart
+  watch_public_server: cd public_server && dart run bin/main.dart
+  start_app: cd app && flutter run -d chrome --web-port=3000
+  watch_client: cd app_server && serverpod generate --watch
+  watch_models: cd app_shared && dart run build_runner watch --delete-conflicting-outputs
+  build_android_release: cd app && flutter build appbundle
+  build_ios_release: cd app && flutter build ipa
+  build_web: cd app && flutter build web
+  run_all_tests: cd app && dart test lib/test
+  translate: ./translate.sh
+  seo: cd app && dart run tools/seo/generate_seo_pages.dart
+  generate_all_assets: |
+    cd app
+    dart run flutter_native_splash:create
+    dart run flutter_launcher_icons
