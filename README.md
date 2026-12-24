@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://postly.ai">ssssss
+  <a href="https://postly.ai">ssss
     <img src="app/assets/images/logo/app_logo_with_app_name.png" alt="Postly Logo" width="260" />
   </a>
 
