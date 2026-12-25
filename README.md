@@ -3,7 +3,7 @@
     <img src="app/assets/images/logo/app_logo_with_app_name.png" alt="Postly Logo" width="260" />
   </a>
 
-  # AI Social Media Scheduler — Postly Monoreposs
+  # AI Social Media Scheduler — Postly Monorepo
 
   **Create. Share. Earn. Grow.**  
   An enterprise-grade, AI-powered multi-channel social media scheduling, publishing, and workspace collaboration platform built with **Flutter**, **Dart**, **Serverpod**, **MongoDB**, **Redis**, and **Kubernetes**.
